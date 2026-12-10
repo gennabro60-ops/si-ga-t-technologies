@@ -39,8 +39,7 @@ function App() {
     const body = encodeURIComponent(
       `Name: ${form.name}\nEmail: ${form.email}\nCompany: ${form.company}\nProject: ${form.project}\n\nProject details:\n${form.details}`
     );
-    // Replace this placeholder with the company's verified business email before launch.
-    window.location.href = `mailto:hello@YOURDOMAIN.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:webnation2030@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
   };
 
@@ -180,7 +179,7 @@ function App() {
       <section className="contact section" id="contact">
         <div className="container contact-grid">
           <div className="contact-copy"><div className="eyebrow"><span className="eyebrow-line"/> 05 — START A PROJECT</div><h2>Let's build something <span>that matters.</span></h2><p>Tell us what your organisation is working towards. We'll use the details to start a focused conversation about the right solution.</p>
-            <div className="contact-detail"><span><Mail size={17}/></span><div><small>EMAIL</small><b>hello@YOURDOMAIN.com</b><em>Replace with your verified business email before publishing.</em></div></div>
+            <div className="contact-detail"><span><Mail size={17}/></span><div><small>EMAIL</small><b>webnation2030@gmail.com</b></div></div>
             <div className="contact-detail"><span><Globe2 size={17}/></span><div><small>LOCATION</small><b>Uganda · Working globally</b></div></div>
           </div>
           <form className="contact-form" onSubmit={submit}>
@@ -190,7 +189,7 @@ function App() {
             <label>What do you need?<select required name="project" value={form.project} onChange={update}><option value="">Select a project type</option><option>Custom software development</option><option>Hotel management software</option><option>Business automation</option><option>SaaS product development</option><option>Other / not sure yet</option></select></label>
             <label>Tell us a little about the project<textarea required name="details" value={form.details} onChange={update} rows="4" placeholder="What are you trying to improve or build?"/></label>
             <button className="button button-primary form-submit" type="submit">Prepare enquiry <ArrowUpRight size={17}/></button>
-            {sent && <p className="form-hint">Your email app should open with the enquiry prepared. The email address is a launch placeholder and must be replaced.</p>}
+            {sent && <p className="form-hint">Your email app should open with the enquiry prepared.</p>}
             <p className="form-privacy">Please don't include passwords, payment details or sensitive personal information.</p>
           </form>
         </div>
